@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Limitly</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+    }
+
+    .page {
+      min-height: 100vh;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to bottom, #1e1b4b, black);
+    }
+
+    .hero h1 {
+      font-size: 75px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 24px;
+      color: #cbd5e1;
+      max-width: 850px;
+      margin: auto;
+      line-height: 1.7;
+    }
+
+    .buttons {
+      margin-top: 40px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .primary-btn {
+      background: #4f46e5;
+      color: white;
+      border: none;
+      padding: 15px 35px;
+      border-radius: 15px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .secondary-btn {
+      background: transparent;
+      color: white;
+      border: 2px solid #555;
+      padding: 15px 35px;
+      border-radius: 15px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .phone-section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .phone {
+      width: 320px;
+      margin: auto;
+      background: #111;
+      border: 4px solid #4f46e5;
+      border-radius: 40px;
+      padding: 25px;
+    }
+
+    .phone h2 {
+      font-size: 35px;
+    }
+
+    .phone-box {
+      background: #1f1f1f;
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .phone-box h3 {
+      font-size: 50px;
+      margin: 10px 0;
+    }
+
+    .gray {
+      color: #aaa;
+    }
+
+    .green {
+      color: #4ade80;
+    }
+
+    .full-btn {
+      width: 100%;
+    }
+
+    .features,
+    .benefits,
+    .tips,
+    .testimonials,
+    .cta {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .features h2,
+    .benefits h2,
+    .tips h2,
+    .testimonials h2,
+    .cta h2 {
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+
+    .section-text {
+      color: #cbd5e1;
+      font-size: 22px;
+      max-width: 850px;
+      margin: auto;
+      line-height: 1.7;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 50px auto 0;
+    }
+
+    .card {
+      background: #111;
+      border: 1px solid #333;
+      border-radius: 25px;
+      padding: 35px;
+    }
+
+    .card h3 {
+      font-size: 28px;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      line-height: 1.7;
+    }
+
+    .emoji {
+      font-size: 50px;
+    }
+
+    .benefits {
+      background: #0f172a;
+    }
+
+    .tips ul {
+      list-style: none;
+      max-width: 800px;
+      margin: 40px auto 0;
+      padding: 0;
+    }
+
+    .tips li {
+      background: #111;
+      border: 1px solid #333;
+      border-radius: 18px;
+      padding: 18px;
+      margin-bottom: 18px;
+      color: #cbd5e1;
+      font-size: 20px;
+    }
+
+    .testimonials {
+      background: #0f172a;
+    }
+
+    .cta p {
+      color: #cbd5e1;
+      font-size: 22px;
+      max-width: 700px;
+      margin: auto auto 40px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #333;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <section class="hero">
+      <h1>Limitly</h1>
+
+      <p>
+        Control your screen time, socialise with friends, improve focus, and build healthier digital habits.
+        Limitly helps students reduce distractions and spend more time on school, hobbies, sleep, and real-life connections.
+      </p>
+
+      <div class="buttons">
+        <button class="primary-btn">Download App</button>
+        <button class="secondary-btn">Learn More</button>
+      </div>
+    </section>
+
+    <section class="phone-section">
+      <div class="phone">
+
+        <h2>Today</h2>
+
+        <div class="phone-box">
+          <p class="gray">Screen Time</p>
+          <h3>1h 42m</h3>
+          <p class="green">↓ 67% from yesterday</p>
+        </div>
+
+        <div class="phone-box">
+          <p>TikTok — Blocked</p>
+        </div>
+
+        <div class="phone-box">
+          <p>YouTube — 30 min left</p>
+        </div>
+
+        <div class="phone-box">
+          <p>Instagram — Blocked</p>
+        </div>
+
+        <button class="primary-btn full-btn">
+          Start Focus Session
+        </button>
+
+      </div>
+    </section>
+
+    <section class="features">
+
+      <h2>Features</h2>
+
+      <p class="section-text">
+        Limitly uses self-regulation tools to help users manage technology in a healthier and more balanced way.
+      </p>
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="emoji">📵</div>
+          <h3>App Blocking</h3>
+          <p>
+            Block distracting apps during study sessions, homework, meals, and sleep hours.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="emoji">⏳</div>
+          <h3>Focus Timer</h3>
+          <p>
+            Use focus sessions and Pomodoro timers to improve concentration and productivity.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="emoji">📊</div>
+          <h3>Progress Tracking</h3>
+          <p>
+            Monitor your habits and screen time improvements with weekly reports and statistics.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="benefits">
+
+      <h2>Why Self-Regulation Matters</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="emoji">🧠</div>
+          <h3>Better Focus</h3>
+          <p>
+            Reducing notifications and social media distractions helps improve concentration at school and during study.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="emoji">😴</div>
+          <h3>Healthier Sleep</h3>
+          <p>
+            Avoiding devices before bed can improve sleep quality and reduce stress.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="emoji">👥</div>
+          <h3>More Social Time</h3>
+          <p>
+            Spending less time scrolling creates more opportunities to socialise and connect with others.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="tips">
+
+      <h2>Healthy Device Habits</h2>
+
+      <p class="section-text">
+        Self-regulation techniques help people manage their behaviour, emotions, and technology use.
+        These strategies improve focus, reduce distractions, and encourage healthier digital habits.
+      </p>
+
+      <ul>
+        <li>✔ <strong>Goal Setting:</strong> Set daily screen time goals and reward yourself for reaching them.</li>
+        <li>✔ <strong>Self-Monitoring:</strong> Track your screen time to recognise unhealthy habits.</li>
+        <li>✔ <strong>Time Management:</strong> Use study timers and schedules to balance work and entertainment.</li>
+        <li>✔ <strong>Impulse Control:</strong> Pause before opening apps and ask if they are necessary.</li>
+        <li>✔ <strong>Environment Control:</strong> Keep devices away during homework, meals, and bedtime.</li>
+        <li>✔ <strong>Healthy Alternatives:</strong> Replace scrolling with hobbies, exercise, reading, or socialising.</li>
+      </ul>
+
+    </section>
+
+    <section class="testimonials">
+
+      <h2>What Users Say</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <p>
+            “Limitly helped me cut my screen time in half during exams.”
+          </p>
+          <h4>— Mia, Student</h4>
+        </div>
+
+        <div class="card">
+          <p>
+            “The focus timer keeps me productive every day.”
+          </p>
+          <h4>— Ethan, Developer</h4>
+        </div>
+
+        <div class="card">
+          <p>
+            “I finally made more friends at school instead of doomscrolling.”
+          </p>
+          <h4>— Noah, Knox Student</h4>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="cta">
+
+      <h2>Ready to Focus?</h2>
+
+      <p>
+        Join thousands building healthier digital habits with Limitly.
+      </p>
+
+      <button class="primary-btn">
+        Download Now
+      </button>
+
+    </section>
+
+    <footer>
+      © 2026 Limitly. All rights reserved.
+    </footer>
+
+  </div>
+</body>
+</html>
